@@ -1,5 +1,11 @@
 # Progress Log
 
+## 2026-12-03 — Machine check-in hook step
+
+- Added a MACHINE CHECK-IN HOOK section to repo-local `start.ai`.
+- Added `scripts/check-checkin-hook.sh` and `scripts/check-checkin-hook.ps1` (copied from fishdan-terraform main).
+- Spec: `specs/008-machine-checkin-hook/spec.md` (006 and 007 are already used by open PRs #5 and #6).
+
 ## 2026-09-02 — Installer hardening and per-command authorization
 
 - Created branch `005-installer-hardening` and `specs/005-installer-hardening/` from a first-time Ubuntu install report (Python 3.13.7) against the 004 installer.
